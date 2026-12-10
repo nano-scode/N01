@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Образовательный лонгрид о народных художественных промыслах России.">
+<title>Народные промыслы России — живая традиция</title>
+<style>
+:root{--ink:#28251f;--muted:#71695d;--paper:#f7f1e6;--cream:#fffaf1;--red:#9e3429;--gold:#bd8b43;--green:#40594a;--line:#e4d8c5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.65}
+a{color:inherit}.topbar{position:absolute;z-index:2;top:0;left:0;right:0;padding:22px 6vw;display:flex;justify-content:space-between;align-items:center;color:#fff}
+.brand{font:700 12px/1.3 Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}.topbar a{text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.08em;border-bottom:1px solid #ffffff88;padding-bottom:5px}
+.hero{min-height:680px;display:grid;place-items:center;text-align:center;padding:120px 24px 90px;color:#fff;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#a84d36 0,#713126 55%,#34251f 100%)}
+.hero:before,.hero:after{content:"";position:absolute;inset:22px;border:1px solid #d9b77b88;pointer-events:none}
+.hero:after{inset:34px;border:1px dashed #d9b77b66}
+.hero-art{position:absolute;inset:0;opacity:.2;background-image:repeating-linear-gradient(45deg,transparent 0 28px,#e4c18a 29px 30px,transparent 31px 58px),repeating-linear-gradient(-45deg,transparent 0 28px,#e4c18a 29px 30px,transparent 31px 58px);mask-image:radial-gradient(ellipse at center,#000 0,transparent 72%)}
+.hero-inner{position:relative;max-width:900px}.eyebrow{font:700 11px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#e7c58b}
+h1{font-size:clamp(48px,8vw,100px);line-height:.98;font-weight:400;margin:24px 0 28px;letter-spacing:-.045em}
+.hero p{font-size:19px;max-width:640px;margin:0 auto;color:#f1e4d2}.ornament{font-size:34px;color:#dfbd80;letter-spacing:.25em;margin:30px 0}
+.scroll{display:inline-block;margin-top:42px;text-decoration:none;border:1px solid #dfbd80;padding:13px 24px;font:11px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.intro{max-width:900px;margin:auto;padding:105px 28px 85px;text-align:center}.kicker{font:700 11px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+h2{font-size:clamp(34px,5vw,56px);line-height:1.1;font-weight:400;margin:16px 0 24px;letter-spacing:-.03em}
+.intro p{font-size:19px;color:var(--muted);max-width:750px;margin:0 auto}
+.divider{height:1px;background:var(--line);max-width:1100px;margin:0 auto;position:relative}.divider:after{content:"✦";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--paper);padding:0 18px;color:var(--gold)}
+.contents{max-width:1100px;margin:0 auto;padding:58px 28px 80px}.contents-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:26px}.contents h2{font-size:38px;margin:8px 0 0}
+.search{width:min(290px,100%);border:1px solid var(--line);background:var(--cream);padding:13px 15px;font:14px Arial,sans-serif;color:var(--ink);outline:none}.search:focus{border-color:var(--red)}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 34px}.filter{border:1px solid var(--line);background:transparent;padding:9px 15px;border-radius:30px;font:11px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);cursor:pointer}.filter.active,.filter:hover{background:var(--red);color:white;border-color:var(--red)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.card{background:var(--cream);border:1px solid var(--line);display:grid;grid-template-columns:38% 1fr;min-height:285px;overflow:hidden;transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-4px);box-shadow:0 15px 35px #4b382015}.art{position:relative;display:grid;place-items:center;overflow:hidden;background:var(--tone,#e6d8bd);min-height:240px}.art:before{content:"";position:absolute;width:190px;height:190px;border:1px solid #ffffff88;transform:rotate(45deg)}.art:after{content:"";position:absolute;width:135px;height:135px;border:1px dashed #ffffff99;border-radius:50%}.art svg{position:relative;z-index:1;width:75%;max-width:150px;height:auto;filter:drop-shadow(0 8px 8px #30201622)}
+.card-body{padding:25px 24px 22px}.region{font:700 10px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}.card h3{font-size:27px;line-height:1.1;font-weight:400;margin:10px 0 12px}.card p{font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 15px}.more{border:0;border-bottom:1px solid var(--gold);padding:0 0 4px;background:none;font:700 11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);cursor:pointer}.details{display:none;margin-top:15px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}.card.open .details{display:block}.card.open .more{color:var(--red)}
+.note{max-width:1100px;margin:0 auto 100px;padding:35px 42px;background:#e9dfcd;border-left:4px solid var(--gold);display:grid;grid-template-columns:1fr 2fr;gap:35px;align-items:center}.note strong{font-size:26px;font-weight:400;line-height:1.2}.note p{margin:0;color:#62594e;font-size:15px}
+.footer{background:#302720;color:#f3e9d9;padding:70px 7vw 45px;text-align:center}.footer .ornament{font-size:26px}.footer h2{font-size:42px}.footer p{color:#c8b9a4;font-size:14px}.author{margin-top:42px;padding-top:22px;border-top:1px solid #ffffff22;font:11px Arial,sans-serif;letter-spacing:.1em;color:#b8a994}
+@media(max-width:760px){.hero{min-height:610px}.topbar{padding:18px 28px}.contents-head{display:block}.search{margin-top:20px}.cards{grid-template-columns:1fr}.note{margin:0 20px 70px;padding:28px;grid-template-columns:1fr;gap:12px}.card{grid-template-columns:34% 1fr}.card-body{padding:20px 17px}.card h3{font-size:23px}}
+@media(max-width:470px){.card{grid-template-columns:1fr}.art{min-height:170px}.art svg{max-height:120px}.intro{padding:75px 24px}.hero p{font-size:16px}}
+
+.school-cover{min-height:235px;padding:58px 24px 45px;background:#f7f1e6;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.school-name{font:600 15px/1.8 Arial,sans-serif;letter-spacing:.035em;color:#28251f}
+.school-rule{margin-top:24px;color:#bd8b43;font-size:20px;letter-spacing:.12em}
+
+</style>
+</head>
+<body>
+
+<section class="school-cover">
+  <div class="school-name">Муниципальное бюджетное общеобразовательное учреждение<br>
+  «Средняя общеобразовательная школа № 6»<br>
+  г. Новомосковск, Тульская область</div>
+  <div class="school-rule">✳ &nbsp; ❖ &nbsp; ✳</div>
+</section>
+
+<header class="topbar"><div class="brand">Культурное наследие России</div><a href="#collection">Исследовать промыслы ↓</a></header>
+<section class="hero">
+  <div class="hero-art"></div>
+  <div class="hero-inner">
+    <div class="eyebrow">История · мастерство · традиции</div>
+    <div class="ornament">✳ ❖ ✳</div>
+    <h1>Народные<br>промыслы России</h1>
+    <p>Путешествие в мир ремёсел, где в каждом узоре, изделии и движении мастера живёт память поколений.</p>
+    <a class="scroll" href="#intro">Начать путешествие</a>
+  </div>
+</section>
+<section class="intro" id="intro">
+  <div class="kicker">Наследие, созданное руками</div>
+  <h2>Традиции, которые продолжают жить</h2>
+  <p>Народные художественные промыслы — это не просто красивые вещи. Это отражение истории и природы родного края, семейных обычаев, представлений о красоте и мастерства, которое передавалось от поколения к поколению.</p>
+</section>
+<div class="divider"></div>
+<main class="contents" id="collection">
+  <div class="contents-head"><div><div class="kicker">Большая карта ремёсел</div><h2>Знакомьтесь с промыслами</h2></div><input class="search" id="search" type="search" placeholder="Найти промысел или регион…"></div>
+  <div class="filters">
+    <button class="filter active" data-filter="all">Все промыслы</button>
+    <button class="filter" data-filter="керамика">Керамика</button>
+    <button class="filter" data-filter="роспись">Роспись</button>
+    <button class="filter" data-filter="металл">Металл и украшения</button>
+    <button class="filter" data-filter="дерево">Работа с деревом</button>
+    <button class="filter" data-filter="текстиль">Текстиль</button>
+  </div>
+  <div class="cards" id="cards">
+    <article class="card" data-category="роспись" data-search="хохлома нижегородская область дерево роспись золото красный черный">
+      <div class="art" style="--tone:#9e3429"><svg viewBox="0 0 160 160" fill="none"><path d="M80 18C63 44 40 53 40 88c0 29 18 48 40 48s40-19 40-48C120 53 97 44 80 18Z" fill="#d5a64f" stroke="#fff0cf" stroke-width="3"/><path d="M80 37c-13 25-27 34-27 53 0 17 12 31 27 31s27-14 27-31C107 71 93 62 80 37Z" fill="#9e3429"/><path d="M80 42v76M57 85c16-9 30-9 46 0M63 65c10 7 16 16 17 27 1-11 8-20 17-27" stroke="#f4d68d" stroke-width="4" stroke-linecap="round"/><circle cx="80" cy="88" r="7" fill="#f4d68d"/></svg></div>
+      <div class="card-body"><div class="region">Нижегородская область</div><h3>Хохломская роспись</h3><p>Золотистые узоры, ягоды и гибкие травы на деревянной посуде. Знаменитый блеск создаётся без использования настоящего золота.</p><button class="more">Узнать больше +</button><div class="details"><b>История.</b> Промысел сформировался в XVII веке в деревнях вокруг села Хохлома. <br><b>Особенности.</b> Дерево грунтуют, покрывают металлическим порошком, расписывают и лакируют. После термообработки поверхность приобретает золотистый оттенок.</div></div>
+    </article>
+    <article class="card" data-category="роспись" data-search="гжель московская область керамика синий белый фарфор">
+      <div class="art" style="--tone:#dce8e9"><svg viewBox="0 0 160 160" fill="none"><path d="M52 28h56l-5 18 12 78c2 13-8 20-29 20H74c-21 0-31-7-29-20l12-78-5-18Z" fill="#fff" stroke="#356c9a" stroke-width="3"/><path d="M57 50h46M58 76c18-13 27 13 44 0M58 99c17-13 27 13 44 0" stroke="#356c9a" stroke-width="4" stroke-linecap="round"/><path d="M80 55c-14-16-25 2-10 10 10 5 10 5 10 5 0 0 0 0 10-5 15-8 4-26-10-10Z" fill="#356c9a"/><path d="M80 70v45" stroke="#356c9a" stroke-width="3"/></svg></div>
+      <div class="card-body"><div class="region">Московская область</div><h3>Гжель</h3><p>Белоснежная керамика с выразительной синей росписью — цветами, листьями и сказочными сюжетами.</p><button class="more">Узнать больше +</button><div class="details"><b>История.</b> Гжельский район известен гончарным производством с XIV века; со временем здесь сложилась узнаваемая школа майолики и фарфора. <br><b>Особенности.</b> Кобальтовую роспись наносят на белую поверхность, а после обжига она приобретает глубокий синий цвет.</div></div>
+    </article>
+    <article class="card" data-category="роспись" data-search="жостово московская область поднос металл роспись цветы">
+      <div class="art" style="--tone:#252a27"><svg viewBox="0 0 160 160" fill="none"><ellipse cx="80" cy="83" rx="65" ry="43" fill="#151816" stroke="#d7b66e" stroke-width="4"/><ellipse cx="80" cy="83" rx="56" ry="34" stroke="#d7b66e" stroke-width="1.5"/><g fill="#c94c39" stroke="#f2c47c" stroke-width="2"><circle cx="65" cy="76" r="15"/><circle cx="91" cy="67" r="13"/><circle cx="92" cy="92" r="12"/></g><g fill="#d9b45f"><path d="M65 57l4 8 9-2-6 7 5 8-10-3-7 7 1-10-8-5 10-1Z"/><path d="M91 51l4 7 8-1-5 6 4 8-9-3-7 6 1-9-7-5 9-1Z"/></g><path d="M65 92q-19 18-34 4m60-3q21 20 38 8" stroke="#79a36c" stroke-width="4" fill="none"/></svg></div>
+      <div class="card-body"><div class="region">Московская область</div><h3>Жостовская роспись</h3><p>Яркие букеты на чёрном фоне металлических подносов. Каждый цветок художник прописывает вручную.</p><button class="more">Узнать больше +</button><div class="details"><b>История.</b> Промысел возник в первой половине XIX века в деревне Жостово. <br><b>Особенности.</b> На металлический поднос наносят грунт, затем многослойную живописную роспись и защитный лак. Композиции могут быть как пышными букетами, так и скромными полевыми цветами.</div></div>
+    </article>
+    <article class="card" data-category="керамика" data-search="дымковская игрушка киров вятка глина керамика">
+      <div class="art" style="--tone:#e7cda9"><svg viewBox="0 0 160 160" fill="none"><path d="M80 35c-18 0-28 13-28 30 0 12 5 20 13 25l-10 42h50l-10-42c8-5 13-13 13-25 0-17-10-30-28-30Z" fill="#fff8e8" stroke="#9b4637" stroke-width="3"/><path d="M60 55q20-17 40 0M60 76h40M64 99h32M61 119h38" stroke="#c34a39" stroke-width="5"/><circle cx="70" cy="65" r="3" fill="#333"/><circle cx="90" cy="65" r="3" fill="#333"/><path d="M73 78q7 7 14 0" stroke="#333" stroke-width="2" fill="none"/></svg></div>
+      <div class="card-body"><div class="region">Кировская область</div><h3>Дымковская игрушка</h3><p>Нарядные глиняные фигурки людей и животных, украшенные кругами, полосами и яркими точками.</p><button class="more">Узнать больше +</button><div class="details"><b>История.</b> Игрушки появились в слободе Дымково близ Вятки и связаны с весенним праздником Свистунья. <br><b>Особенности.</b> Фигурки лепят из местной глины, сушат, обжигают, белят и расписывают яркими красками.</div></div>
+    </article>
+    <article class="card" data-category="керамика" data-search="скопинская керамика рязанская область гончарство">
+      <div class="art" style="--tone:#6f7c56"><svg viewBox="0 0 160 160" fill="none"><path d="M48 65h64l-8 68H56l-8-68Z" fill="#b7a05d" stroke="#f1e2b5" stroke-width="3"/><path d="M54 65q26-38 52 0M48 82q32 12 64 0" stroke="#e9d49c" stroke-width="4" fill="none"/><path d="M62 68c-15-28 8-40 18-20 10-20 33-8 18 20" fill="#9d5e35" stroke="#f1e2b5" stroke-width="3"/><circle cx="80" cy="95" r="7" fill="#e8d49b"/></svg></div>
+      <div class="card-body"><div class="region">Рязанская область</div><h3>Скопинская керамика</h3><p>Фантастические сосуды и фигурные изделия с птицами, зверями и сказочными существами.</p><button class="more">Узнать больше +</button><div class="details"><b>История.</b> Гончарство в Скопине развивалось с XVII века, а сложная фигурная керамика стала особенно известна в XIX столетии. <br><b>Особенности.</b> К сосуду добавляют лепные детали и скульптурные фигуры, затем покрывают цветной глазурью.</div></div>
+    </article>
+    <article class="card" data-category="металл" data-search="каслинское литье челябинская область чугун металл">
+      <div class="art" style="--tone:#343536"><svg viewBox="0 0 160 160" fill="none"><path d="M42 122V45h76v77M32 45h96M54 45V30h52v15M52 62h56M52 82h56M52 102h56" stroke="#d9d0bd" stroke-width="5"/><path d="M42 122h76M64 62v60M96 62v60" stroke="#b7a58b" stroke-width="3"/><circle cx="80" cy="25" r="10" stroke="#d9d0bd" stroke-width="3"/></svg></div>
+      <div class="card-body"><div class="region">Челябинская область</div><h3>Каслинское литьё</h3><p>Изящные чугунные скульптуры, ажурные решётки и предметы интерьера с тончайшей проработкой деталей.</p><button class="more">Узнать больше +</button><div class="details"><b>История.</b> Промысел зародился в середине XVIII века на Каслинском заводе. Всемирную известность ему принял чугунный павильон на выставке в Париже в 1900 году. <br><b>Особенности.</b> Мастера используют художественное литьё по песчаным формам, позволяющее передавать сложные детали.</div></div>
+    </article>
+    <article class="card" data-category="металл" data-search="кубачинское серебро дагестан ювелир металл украшения">
+      <div class="art" style="--tone:#777d80"><svg viewBox="0 0 160 160" fill="none"><path d="M80 20 126 48v64l-46 28-46-28V48l46-28Z" stroke="#f3e7cf" stroke-width="4"/><path d="M80 32 113 52v56l-33 20-33-20V52l33-20Z" stroke="#f3e7cf" stroke-width="2"/><path d="m80 48 9 22 23 2-18 15 6 22-20-13-20 13 6-22-18-15 23-2 9-22Z" fill="#d9c9a5" stroke="#fff4d8" stroke-width="2"/></svg></div>
+      <div class="card-body"><div class="region">Республика Дагестан</div><h3>Кубачинское серебро</h3><p>Ювелирные изделия с тонкой гравировкой, чернью, филигранью и растительными орнаментами.</p><button class="more">Узнать больше +</button><div class="details"><b>История.</b> Кубачи издавна славится мастерами-оружейниками и ювелирами; ремесленные традиции аула уходят в средневековье. <br><b>Особенности.</b> Серебро украшают гравировкой, чернением, филигранью и инкрустацией цветными камнями.</div></div>
+    </article>
+    <article class="card" data-category="дерево" data-search="богородская резьба московская область дерево игрушки">
+      <div class="art" style="--tone:#c7a477"><svg viewBox="0 0 160 160" fill="none"><path d="M80 28c-18 0-29 14-29 32 0 12 5 21 13 27l-9 44h50l-9-44c8-6 13-15 13-27 0-18-11-32-29-32Z" fill="#e8d3ae" stroke="#795537" stroke-width="4"/><circle cx="70" cy="59" r="3" fill="#493a2c"/><circle cx="90" cy="59" r="3" fill="#493a2c"/><path d="M69 75q11 10 22 0M64 98h32M61 116h38" stroke="#795537" stroke-width="3" fill="none"/><path d="M38 140h84" stroke="#795537" stroke-width="5"/></svg></div>
+      <div class="card-body"><div class="region">Московская область</div><h3>Богородская резьба</h3><p>Деревянные игрушки и скульптуры, известные подвижными механизмами и выразительной пластикой.</p><button class="more">Узнать больше +</button><div class="details"><b>История.</b> Центром промысла стало село Богородское неподалёку от Сергиева Посада. Традиция известна с XVII века. <br><b>Особенности.</b> Фигурки вырезают преимущественно из липы. Знаменитые игрушки на планках приводятся в движение руками — например, «Кузнецы».</div></div>
+    </article>
+    <article class="card" data-category="текстиль" data-search="торжокское золотное шитье тверская область вышивка текстиль">
+      <div class="art" style="--tone:#793c38"><svg viewBox="0 0 160 160" fill="none"><path d="M80 22 92 56l36 4-27 24 8 36-29-19-29 19 8-36-27-24 36-4 12-34Z" stroke="#e7c77e" stroke-width="4" fill="none"/><path d="M80 44v68M50 78h60M59 57l42 42M101 57 59 99" stroke="#e7c77e" stroke-width="3"/><circle cx="80" cy="80" r="12" fill="#d8b568"/></svg></div>
+      <div class="card-body"><div class="region">Тверская область</div><h3>Золотное шитьё</h3><p>Вышивка золотыми и серебряными нитями, создающая рельефные узоры на ткани.</p><button class="more">Узнать больше +</button><div class="details"><b>История.</b> В Торжке золотным шитьём занимались уже в средневековье; позднее изделия украшали одежду и предметы для императорского двора. <br><b>Особенности.</b> Металлическую нить укладывают по ткани и закрепляют стежками. Для объёма под узор подкладывают настил.</div></div>
+    </article>
+    <article class="card" data-category="роспись" data-search="мезенская роспись архангельская область север кони олени">
+      <div class="art" style="--tone:#e7d3b3"><svg viewBox="0 0 160 160" fill="none"><path d="M30 112h100M30 83h100M30 54h100" stroke="#a43d2c" stroke-width="3"/><g fill="#a43d2c"><path d="M43 70h34l8 9-7 4-5-5H53l-7 9-7-3 7-11Z"/><path d="M93 70h30l7 9-6 4-6-5h-18l-6 9-7-3 6-11Z"/></g><path d="M36 39l10 10-10 10-10-10 10-10ZM80 39l10 10-10 10-10-10 10-10ZM124 39l10 10-10 10-10-10 10-10Z" stroke="#28251f" stroke-width="3"/><path d="m35 97 8 8-8 8-8-8 8-8Zm45 0 8 8-8 8-8-8 8-8Zm45 0 8 8-8 8-8-8 8-8Z" fill="#28251f"/></svg></div>
+      <div class="card-body"><div class="region">Архангельская область</div><h3>Мезенская роспись</h3><p>Графичные красно-чёрные узоры, кони и олени на деревянных предметах быта Русского Севера.</p><button class="more">Узнать больше +</button><div class="details"><b>История.</b> Роспись сложилась в XIX веке на реке Мезени, сохранив древние мотивы северного искусства. <br><b>Особенности.</b> Используют два основных цвета — красную охру и чёрную сажу. Композиции строятся из ярусов геометрических символов и изображений животных.</div></div>
+    </article>
+  </div>
+  <p id="empty" style="display:none;text-align:center;color:var(--muted);padding:30px">Ничего не найдено. Попробуйте изменить запрос.</p>
+</main>
+<aside class="note"><strong>У каждого края — свой язык искусства</strong><p>Роспись, керамика, резьба, ткачество и обработка металла складывались веками. Материалы и орнаменты зависели от природы региона, а секреты мастерства сохранялись в семьях и ремесленных центрах.</p></aside>
+<footer class="footer"><div class="eyebrow">Сохраняя прошлое — создаём будущее</div><div class="ornament">✳ ❖ ✳</div><h2>Традиция продолжается</h2><p>Народные промыслы — часть культурного богатства России.<br>Узнавая их, мы сохраняем память о мастерстве и творчестве наших предков.</p><div class="author">Автор: Недосейкин Абрам Дониэлевич<br>ученик 11 «А» класса</div></footer>
+<script>
+const cards=[...document.querySelectorAll('.card')], buttons=[...document.querySelectorAll('.filter')], search=document.getElementById('search');
+let active='all';
+function update(){const q=search.value.trim().toLowerCase();let shown=0;cards.forEach(c=>{const ok=(active==='all'||c.dataset.category===active)&&(!q||c.dataset.search.includes(q)||c.innerText.toLowerCase().includes(q));c.style.display=ok?'grid':'none';if(ok)shown++});document.getElementById('empty').style.display=shown?'none':'block'}
+buttons.forEach(b=>b.addEventListener('click',()=>{buttons.forEach(x=>x.classList.remove('active'));b.classList.add('active');active=b.dataset.filter;update()}));
+search.addEventListener('input',update);
+document.querySelectorAll('.more').forEach(b=>b.addEventListener('click',()=>{const c=b.closest('.card');c.classList.toggle('open');b.textContent=c.classList.contains('open')?'Скрыть −':'Узнать больше +'}));
+</script>
+</body>
+</html>
